@@ -1,5 +1,8 @@
 name: Verify course and containers
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -19,6 +22,7 @@ jobs:
       - run: npm ci
       - run: node scripts/export-course.mjs && git diff --exit-code -- docs/course.md docs/sources.md public/source-register.md
       - run: npm run build
+      - run: npm run build:pages
       - run: python -m pip install -r requirements.lock
       - run: python -m pip check && python -m pytest -q
       - run: node scripts/check-snippets.mjs
