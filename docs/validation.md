@@ -45,6 +45,8 @@ The interface now defaults to Light, with saved Paper and Dark options. All 16 b
 
 Pages is configured to publish native browser modules directly from `main` at repository root, using `.nojekyll`. This allows GitHub's built-in Pages deployment to publish each main-branch push without relying on the blocked custom course CI. See [github-pages.md](github-pages.md) for the current publishing setup.
 
+The repository settings were verified through GitHub's API: `build_type=legacy`, source `main` at `/`, HTTPS enforced, and the `github-pages` environment permits deployments from `main`.
+
 ### GitHub Pages follow-up
 
 The [Pages deployment](https://github.com/brianlukonsolo/langchain-langgraph-field-guide/actions/runs/50214252155) completed successfully on 18 December 2026, independently of the blocked course CI. The live site is **https://brianlukonsolo.github.io/langchain-langgraph-field-guide/**. The source changes passed all 14 regular browser tests plus the repository-prefix deployment checks at 1440px and 390px widths. Those deployment checks were also run successfully against the actual public HTTPS site. This is deployment and browser evidence, not a claim that the blocked hosted course test job ran.
