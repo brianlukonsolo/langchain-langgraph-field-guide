@@ -136,7 +136,7 @@ npm test
 Remove-Item Env:COURSE_URL
 ```
 
-See the [validation record](docs/validation.md) for the checks performed on this release. Tests cover all lesson routes, mobile navigation, search, progress persistence, quiz feedback, architecture decisions, tenant filtering, malformed approvals, process restart, and a crash after the effect commits. GitHub Actions repeats build, browser, Python, and Docker checks without provider credentials.
+See the [validation record](docs/validation.md) for the checks performed on this release. Tests cover all lesson routes, mobile navigation, search, progress persistence, quiz feedback, architecture decisions, tenant filtering, malformed approvals, process restart, and a crash after the effect commits. The GitHub Actions workflow is configured to repeat build, browser, Python, and Docker checks without provider credentials; its first hosted run was blocked before execution by an account billing lock. Local verification passed.
 
 ## 🏗️ What “enterprise” means here
 
