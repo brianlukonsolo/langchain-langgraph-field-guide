@@ -1,0 +1,21 @@
+services:
+  course:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+  labs:
+    build:
+      context: .
+      dockerfile: labs/Dockerfile
+    profiles: [labs]
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    command: ["python", "-m", "pytest", "-q"]

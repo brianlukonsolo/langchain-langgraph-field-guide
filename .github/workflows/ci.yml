@@ -1,0 +1,35 @@
+name: Verify course and containers
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  course:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: npm ci
+      - run: node scripts/export-course.mjs && git diff --exit-code -- docs/course.md docs/sources.md public/source-register.md
+      - run: npm run build
+      - run: python -m pip install -r requirements.lock
+      - run: python -m pip check && python -m pytest -q
+      - run: node scripts/check-snippets.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: docker compose up --build -d --wait
+      - run: npm test
+        env:
+          COURSE_URL: http://127.0.0.1:8080
+      - run: node scripts/accessibility.mjs
+        env:
+          COURSE_URL: http://127.0.0.1:8080
+      - run: docker compose --profile labs run --build --rm labs
+      - if: always()
+        run: docker compose down
