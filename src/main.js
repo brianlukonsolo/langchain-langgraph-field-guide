@@ -1,5 +1,5 @@
-import './style.css';
 import { assetPath } from './assets.js';
+import { setTheme } from './theme.js';
 import { modules, lessons, totalMinutes } from './course.js';
 import { architecture, bindArchitecture } from './map.js';
 import { sources, supplemental } from './sources.js';
@@ -25,8 +25,10 @@ function shell() {
     <nav class="module-nav">${modules.map(m=>`<a href="#lesson/${lessons.find(l=>l.module===m.id).slug}" data-module="${m.id}"><span class="module-num ${m.color}">${m.id}</span><span>${m.title}</span><span class="module-check" data-check="${m.id}">·</span></a>`).join('')}</nav>
     <div class="sidebar-bottom"><div class="progress-label"><span>Your progress</span><strong class="progress-pct">${percent()}%</strong></div><div class="progress-track"><i style="width:${percent()}%"></i></div><small class="progress-count">${progress.completed.length} of 24 lessons completed</small><a class="author" href="https://github.com/brianlukonsolo" target="_blank" rel="noopener noreferrer"><span class="avatar">BL</span><span>Brian Lukonsolo<small>COURSE AUTHOR</small></span><span>↗</span></a></div>
   </aside>
-  <div class="workspace"><header class="topbar"><button id="menu" class="menu" aria-label="Toggle course navigation" aria-expanded="false">☰</button><div class="breadcrumb">The field guide <span>/</span> <strong id="crumb">Overview</strong></div><div class="top-meta"><span class="desktop-only">SOURCE CHECKED · 18 DEC 2026</span><a href="https://github.com/brianlukonsolo/langchain-langgraph-field-guide" target="_blank" rel="noopener noreferrer">GitHub ${arrow}</a></div></header><main id="main" tabindex="-1"></main><footer><span>© ${new Date().getFullYear()} Brian Lukonsolo · MIT</span><span>Built for understanding. Designed for production.</span><a href="#sources">Sources & version notes ↗</a></footer></div>`;
+  <div class="workspace"><header class="topbar"><button id="menu" class="menu" aria-label="Toggle course navigation" aria-expanded="false">☰</button><div class="breadcrumb">The field guide <span>/</span> <strong id="crumb">Overview</strong></div><div class="top-meta"><label class="theme-picker"><span>THEME</span><select id="theme" aria-label="Colour theme"><option value="light">Light</option><option value="paper">Paper</option><option value="dark">Dark</option></select></label><span class="desktop-only">SOURCE CHECKED · 18 DEC 2026</span><a href="https://github.com/brianlukonsolo/langchain-langgraph-field-guide" target="_blank" rel="noopener noreferrer">GitHub ${arrow}</a></div></header><main id="main" tabindex="-1"></main><footer><span>© ${new Date().getFullYear()} Brian Lukonsolo · MIT</span><span>Built for understanding. Designed for production.</span><a href="#sources">Sources & version notes ↗</a></footer></div>`;
   $('#menu').onclick = () => { const open=document.body.classList.toggle('nav-open'); $('#menu').setAttribute('aria-expanded',String(open)); };
+  $('#theme').value = document.documentElement.dataset.theme;
+  $('#theme').onchange = () => setTheme($('#theme').value);
 }
 
 function terminal(code, title='example.py', language='PYTHON') {

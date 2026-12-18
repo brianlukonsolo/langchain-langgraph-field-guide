@@ -7,9 +7,9 @@ These results describe checks actually performed during project creation, rather
 | Frontend production build | Passed locally and inside the multi-stage Docker build |
 | Python regression suite, Windows / Python 3.12.3 | 25 passed |
 | Python regression suite, Linux Python 3.12 container | 25 passed |
-| Chromium desktop and mobile browser suite against Nginx container | 14 passed |
+| Chromium desktop and mobile browser suite against Nginx container | 16 passed, including theme defaults and persistence |
 | Python lesson-example syntax | All 21 Python examples compiled; 3 shell lessons excluded |
-| Automated axe checks, WCAG 2 A/AA and 2.1 AA tags | Zero reported violations on overview, curriculum, systems lesson, architecture, labs, and sources |
+| Automated axe checks, WCAG 2 A/AA and 2.1 AA tags | Zero reported violations on overview, curriculum, systems lesson, architecture, labs, and sources across Light, Paper, and Dark (18 combinations) |
 | Primary-source HTTP checks | All 33 reference pages returned HTTP 200 |
 | Fresh PyPI metadata | Confirmed LangChain 1.7.0, LangGraph 1.3.4, langchain-openai 1.8.11, checkpoint-sqlite 3.2.0 |
 | Python dependency consistency | `pip check` found no broken requirements |
@@ -38,6 +38,12 @@ These results describe checks actually performed during project creation, rather
 - Reusing an operation key with a changed payload is rejected.
 
 ## Limits
+
+### Themes and automatic-publishing follow-up
+
+The interface now defaults to Light, with saved Paper and Dark options. All 16 browser checks passed on the Vite development server and the rebuilt Docker/Nginx container. Native-source and bundled Pages previews passed desktop/mobile checks of all 24 lessons, asset/download paths, theme switching and persistence, and browser errors. Screenshots were refreshed for the bright default.
+
+Pages is configured to publish native browser modules directly from `main` at repository root, using `.nojekyll`. This allows GitHub's built-in Pages deployment to publish each main-branch push without relying on the blocked custom course CI. See [github-pages.md](github-pages.md) for the current publishing setup.
 
 ### GitHub Pages follow-up
 

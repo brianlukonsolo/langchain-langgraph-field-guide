@@ -1,0 +1,443 @@
+/* The original palette in style.css remains the Dark theme. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --theme-canvas: #f5f7f4;
+  --theme-surface: #ffffff;
+  --theme-soft: #edf3ed;
+  --theme-selected: #e3f0e6;
+  --theme-ink: #1d2a22;
+  --theme-body: #43564a;
+  --theme-caption: #596b5f;
+  --theme-line: #d8e1d8;
+  --theme-control: #7b9081;
+  --theme-accent: #1c6844;
+  --theme-title-accent: #356b4d;
+  --theme-blue-surface: #eef4fa;
+  --theme-purple-surface: #f3eff9;
+  --theme-amber-surface: #fbf3e4;
+  --theme-hover: #e5eee6;
+  --muted: #52655a;
+  --line: var(--theme-line);
+  --mint: var(--theme-accent);
+  --blue: #275c90;
+  --amber: #855b18;
+  --purple: #704c99;
+  color: var(--theme-ink);
+  background: var(--theme-canvas);
+}
+
+:root[data-theme='paper'] {
+  color-scheme: light;
+  --theme-canvas: #f6f1e6;
+  --theme-surface: #fffdf7;
+  --theme-soft: #eee8d9;
+  --theme-selected: #e6ebdb;
+  --theme-ink: #2a2b23;
+  --theme-body: #53574a;
+  --theme-caption: #696252;
+  --theme-line: #dcd3c0;
+  --theme-control: #95856b;
+  --theme-accent: #356349;
+  --theme-title-accent: #5d6846;
+  --theme-blue-surface: #eaf0f2;
+  --theme-purple-surface: #f1eaf0;
+  --theme-amber-surface: #f4ead5;
+  --theme-hover: #ebe7d8;
+  --muted: #615e50;
+  --line: var(--theme-line);
+  --mint: var(--theme-accent);
+  --blue: #315c79;
+  --amber: #815319;
+  --purple: #744d7d;
+  color: var(--theme-ink);
+  background: var(--theme-canvas);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) ::selection {
+  color: #ffffff;
+  background: var(--theme-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) body {
+  background: var(--theme-canvas);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .sidebar,
+:root:is([data-theme='light'], [data-theme='paper']) .topbar {
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .sidebar {
+  box-shadow: 1px 0 0 rgb(24 49 31 / 2%);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .skip {
+  color: #ffffff;
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .brand small,
+:root:is([data-theme='light'], [data-theme='paper']) .edition,
+:root:is([data-theme='light'], [data-theme='paper']) .edition > span:last-child,
+:root:is([data-theme='light'], [data-theme='paper']) .nav-label,
+:root:is([data-theme='light'], [data-theme='paper']) .progress-count,
+:root:is([data-theme='light'], [data-theme='paper']) .author small,
+:root:is([data-theme='light'], [data-theme='paper']) .author > span:last-child,
+:root:is([data-theme='light'], [data-theme='paper']) .breadcrumb,
+:root:is([data-theme='light'], [data-theme='paper']) .breadcrumb span,
+:root:is([data-theme='light'], [data-theme='paper']) .top-meta,
+:root:is([data-theme='light'], [data-theme='paper']) .hero-note,
+:root:is([data-theme='light'], [data-theme='paper']) .note-divider,
+:root:is([data-theme='light'], [data-theme='paper']) .visual-label,
+:root:is([data-theme='light'], [data-theme='paper']) .visual-footer,
+:root:is([data-theme='light'], [data-theme='paper']) .stats span,
+:root:is([data-theme='light'], [data-theme='paper']) .phase-top,
+:root:is([data-theme='light'], [data-theme='paper']) .feature-tags,
+:root:is([data-theme='light'], [data-theme='paper']) footer,
+:root:is([data-theme='light'], [data-theme='paper']) .curriculum-tools,
+:root:is([data-theme='light'], [data-theme='paper']) .lesson-count,
+:root:is([data-theme='light'], [data-theme='paper']) .duration,
+:root:is([data-theme='light'], [data-theme='paper']) .reader-top,
+:root:is([data-theme='light'], [data-theme='paper']) .section-index,
+:root:is([data-theme='light'], [data-theme='paper']) .lesson-sources p,
+:root:is([data-theme='light'], [data-theme='paper']) .version-grid span,
+:root:is([data-theme='light'], [data-theme='paper']) .source-list > a > span,
+:root:is([data-theme='light'], [data-theme='paper']) .source-list small,
+:root:is([data-theme='light'], [data-theme='paper']) .boundary-label {
+  color: var(--theme-caption);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .primary a,
+:root:is([data-theme='light'], [data-theme='paper']) .primary a > span:last-child,
+:root:is([data-theme='light'], [data-theme='paper']) .module-nav a,
+:root:is([data-theme='light'], [data-theme='paper']) .progress-label,
+:root:is([data-theme='light'], [data-theme='paper']) .hero p,
+:root:is([data-theme='light'], [data-theme='paper']) .phase-card p,
+:root:is([data-theme='light'], [data-theme='paper']) .feature-split p,
+:root:is([data-theme='light'], [data-theme='paper']) .bottom-callout p,
+:root:is([data-theme='light'], [data-theme='paper']) .lesson-row small,
+:root:is([data-theme='light'], [data-theme='paper']) .reader-outcome,
+:root:is([data-theme='light'], [data-theme='paper']) .objective p,
+:root:is([data-theme='light'], [data-theme='paper']) .prose p,
+:root:is([data-theme='light'], [data-theme='paper']) .exercise p,
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-feedback,
+:root:is([data-theme='light'], [data-theme='paper']) .lab-card p,
+:root:is([data-theme='light'], [data-theme='paper']) .source-note p,
+:root:is([data-theme='light'], [data-theme='paper']) .source-list p,
+:root:is([data-theme='light'], [data-theme='paper']) .legend,
+:root:is([data-theme='light'], [data-theme='paper']) .map-detail p,
+:root:is([data-theme='light'], [data-theme='paper']) .map-detail ul,
+:root:is([data-theme='light'], [data-theme='paper']) .sim-controls label {
+  color: var(--theme-body);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .breadcrumb strong,
+:root:is([data-theme='light'], [data-theme='paper']) .top-meta a {
+  color: var(--theme-ink);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .primary a.active,
+:root:is([data-theme='light'], [data-theme='paper']) .module-nav a.current {
+  color: var(--theme-accent);
+  background: var(--theme-selected);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .primary a.active > span:last-child {
+  color: var(--theme-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .primary a:hover,
+:root:is([data-theme='light'], [data-theme='paper']) .module-nav a:hover,
+:root:is([data-theme='light'], [data-theme='paper']) .lesson-row:hover {
+  color: var(--theme-ink);
+  background: var(--theme-hover);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .module-num {
+  opacity: 1;
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .progress-track {
+  background: var(--theme-line);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .avatar,
+:root:is([data-theme='light'], [data-theme='paper']) .top-meta a,
+:root:is([data-theme='light'], [data-theme='paper']) .menu,
+:root:is([data-theme='light'], [data-theme='paper']) .button {
+  border-color: var(--theme-control);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) h1 em {
+  color: var(--theme-title-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .eyebrow {
+  color: var(--theme-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .button {
+  color: var(--theme-ink);
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .primary-button {
+  color: #ffffff;
+  border-color: var(--theme-accent);
+  background: var(--theme-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .text-link,
+:root:is([data-theme='light'], [data-theme='paper']) footer a,
+:root:is([data-theme='light'], [data-theme='paper']) summary,
+:root:is([data-theme='light'], [data-theme='paper']) .lesson-sources a,
+:root:is([data-theme='light'], [data-theme='paper']) .source-note a,
+:root:is([data-theme='light'], [data-theme='paper']) .reader-navigation {
+  color: var(--theme-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .hero-visual {
+  border-color: var(--theme-line);
+  background: var(--theme-surface);
+  box-shadow: 0 12px 40px rgb(24 49 31 / 3%);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .graph-input,
+:root:is([data-theme='light'], [data-theme='paper']) .graph-input span,
+:root:is([data-theme='light'], [data-theme='paper']) .graph-link,
+:root:is([data-theme='light'], [data-theme='paper']) .graph-row,
+:root:is([data-theme='light'], [data-theme='paper']) .flow-arrow {
+  color: var(--theme-caption);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .graph-frame {
+  border-color: var(--theme-control);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .frame-label {
+  color: var(--theme-accent);
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .graph-pill {
+  color: var(--theme-accent);
+  border-color: var(--theme-control);
+  background: var(--theme-selected);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .graph-tool {
+  color: var(--blue);
+  border-color: var(--theme-control);
+  background: var(--theme-blue-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .graph-model {
+  color: var(--purple);
+  border-color: var(--theme-control);
+  background: var(--theme-purple-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .graph-approval {
+  color: var(--amber);
+  border-color: var(--theme-control);
+  background: var(--theme-amber-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .visual-footer {
+  border-color: var(--theme-line);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .stats strong small {
+  color: var(--theme-body);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .phase-card,
+:root:is([data-theme='light'], [data-theme='paper']) .module-block,
+:root:is([data-theme='light'], [data-theme='paper']) .lab-card,
+:root:is([data-theme='light'], [data-theme='paper']) .version-grid > div {
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .bottom-callout,
+:root:is([data-theme='light'], [data-theme='paper']) .exercise,
+:root:is([data-theme='light'], [data-theme='paper']) .quiz,
+:root:is([data-theme='light'], [data-theme='paper']) .map-detail {
+  background: var(--theme-soft);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .search-wrap {
+  border-color: var(--theme-control);
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .search-wrap input {
+  color: var(--theme-ink);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .search-wrap input::placeholder {
+  color: var(--theme-caption);
+  opacity: 1;
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .lesson-row,
+:root:is([data-theme='light'], [data-theme='paper']) details {
+  border-color: var(--theme-line);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .empty-state {
+  color: var(--theme-body);
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .pill {
+  color: var(--accent, var(--theme-body));
+  border-color: var(--theme-control);
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-option {
+  color: var(--theme-ink);
+  border-color: var(--theme-control);
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-option span {
+  color: var(--theme-accent);
+  border-color: var(--theme-control);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-option:hover,
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-option.selected {
+  border-color: var(--theme-accent);
+  background: var(--theme-selected);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-feedback.correct {
+  color: var(--theme-accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .quiz-feedback.incorrect {
+  color: var(--amber);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .diagram-layout {
+  background: var(--theme-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .diagram-canvas {
+  background-image: radial-gradient(rgb(89 111 94 / 17%) 1px, transparent 1px);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .map-node {
+  border-color: var(--theme-control);
+  background: var(--theme-selected);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .map-node.blue {
+  border-color: var(--theme-control);
+  background: var(--theme-blue-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .map-node.purple {
+  border-color: var(--theme-control);
+  background: var(--theme-purple-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .map-node.amber {
+  border-color: var(--theme-control);
+  background: var(--theme-amber-surface);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .map-node:is(:hover, .active) {
+  border-color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .map-node small {
+  color: var(--theme-body);
+}
+
+/* Retain the dark code canvas in each theme; only surrounding UI is bright. */
+:root:is([data-theme='light'], [data-theme='paper']) .lab-card code {
+  color: #c1dfca;
+  border-color: #2c4132;
+  background: #0b130e;
+}
+
+/* New theme control: dark values apply only to the newly introduced picker. */
+.theme-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  color: #b6cdbf;
+}
+
+.theme-picker label,
+.theme-picker > span,
+.theme-picker .theme-label {
+  font: 8px ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: 0.8px;
+}
+
+.theme-picker select {
+  color-scheme: dark;
+  color: #dfebe3;
+  background: #17221b;
+  border: 1px solid #71897a;
+  border-radius: 3px;
+  padding: 8px 7px;
+  font: 10px ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .theme-picker {
+  color: var(--theme-caption);
+}
+
+:root:is([data-theme='light'], [data-theme='paper']) .theme-picker select {
+  color-scheme: light;
+  color: var(--theme-ink);
+  border-color: var(--theme-control);
+  background: var(--theme-surface);
+}
+
+.theme-picker select:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  :root:is([data-theme='light'], [data-theme='paper']) .sidebar {
+    box-shadow: 20px 0 60px rgb(28 43 31 / 16%);
+  }
+
+  .top-meta:has(.theme-picker) {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .theme-picker > span,
+  .theme-picker .theme-label {
+    display: none;
+  }
+
+  .theme-picker select {
+    max-width: 76px;
+    padding: 7px 4px;
+    font-size: 9px;
+  }
+
+  .top-meta:has(.theme-picker) {
+    gap: 8px;
+  }
+
+  .topbar:has(.theme-picker) .breadcrumb {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}

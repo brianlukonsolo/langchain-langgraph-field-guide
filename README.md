@@ -1,14 +1,16 @@
 <p align="center"><img src="public/brand.png" alt="LangChain / LangGraph Field Guide — Brian Lukonsolo" width="100%"></p>
 
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/langchain-langgraph-field-guide/">Open the live course →</a></strong><br>Automatically updated whenever changes are pushed to <code>main</code>.</p>
+
 <p align="center"><strong>Understand the system. Build agents you can explain.</strong><br>A hands-on course by <a href="https://github.com/brianlukonsolo">Brian Lukonsolo</a>.</p>
 
 <p align="center">📚 12 modules · 24 lessons · 🧪 6 executable labs · 🐳 Docker · 🧭 Interactive architecture</p>
 
-<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/langchain-langgraph-field-guide/">Open the live course on GitHub Pages →</a></strong></p>
-
 A comprehensive introduction to engineering enterprise AI agents with **LangChain 1.7.0** and **LangGraph 1.3.4**. Start with Python and model interfaces, then work through tools, retrieval, explicit graph state, durable execution, human review, security, evaluation, and production operations.
 
 The course combines roughly **9,700 words** of original teaching material with exercises, worked solutions, knowledge checks, and a runnable support-operations capstone. The frontend is a restrained, responsive learning environment with terminal-style examples, search, and locally saved progress.
+
+Choose **Light**, **Paper**, or **Dark** in the header. Light is the default, and your browser remembers your choice. The live site updates automatically after each push to `main`.
 
 **Source snapshot: 18 December 2026.** Framework explanations link to official documentation; security and operations material links to primary OWASP, MCP, Python, Docker, and Google SRE references. See the [source and version register](docs/sources.md). “Latest” is date-bounded: dependencies are pinned so your course stays reproducible.
 
