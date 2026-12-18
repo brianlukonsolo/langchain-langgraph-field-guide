@@ -4,6 +4,8 @@ The public site address is:
 
 **https://brianlukonsolo.github.io/langchain-langgraph-field-guide/**
 
+Published successfully on 18 December 2026. The [Pages deployment](https://github.com/brianlukonsolo/langchain-langgraph-field-guide/actions/runs/50214252155) completed successfully. The live HTTPS site passed desktop/mobile browser checks for routes, downloads, public assets, layout overflow, and browser errors.
+
 The static course can run on Pages without Docker or an agent backend. Python labs remain local/container exercises. Browser progress is stored per browser origin, so progress on localhost and github.io is separate.
 
 ## Deployment

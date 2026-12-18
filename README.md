@@ -4,6 +4,8 @@
 
 <p align="center">📚 12 modules · 24 lessons · 🧪 6 executable labs · 🐳 Docker · 🧭 Interactive architecture</p>
 
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/langchain-langgraph-field-guide/">Open the live course on GitHub Pages →</a></strong></p>
+
 A comprehensive introduction to engineering enterprise AI agents with **LangChain 1.7.0** and **LangGraph 1.3.4**. Start with Python and model interfaces, then work through tools, retrieval, explicit graph state, durable execution, human review, security, evaluation, and production operations.
 
 The course combines roughly **9,700 words** of original teaching material with exercises, worked solutions, knowledge checks, and a runnable support-operations capstone. The frontend is a restrained, responsive learning environment with terminal-style examples, search, and locally saved progress.
@@ -13,6 +15,8 @@ The course combines roughly **9,700 words** of original teaching material with e
 ![Course desktop preview](docs/screenshot.png)
 
 ## 🚀 Start the course
+
+Read the **[live GitHub Pages edition](https://brianlukonsolo.github.io/langchain-langgraph-field-guide/)** without installing anything. The Python labs run locally or in Docker. See [Pages deployment instructions](docs/github-pages.md) to publish future updates.
 
 Install and start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/), with a working Linux-container backend. Then:
 

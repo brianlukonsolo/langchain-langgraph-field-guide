@@ -17,7 +17,8 @@ These results describe checks actually performed during project creation, rather
 | Frontend container health | Healthy; `/health` returned HTTP 200 |
 | Docker Desktop | Installed 4.103.0; engine 29.10.2 and Compose v5.8.1 running |
 | Visual inspection | Desktop/mobile course screenshots, generated banner, and full architecture poster reviewed |
-| GitHub-hosted Actions | Blocked before execution by the account's billing lock; no hosted test result is claimed |
+| GitHub-hosted course CI | Blocked before execution by the account's billing lock; no hosted test result is claimed |
+| GitHub Pages deployment | Successful; live HTTPS site passed desktop/mobile route, download, asset, layout, and browser-error checks |
 
 ## Meaningful behaviours covered
 
@@ -37,6 +38,10 @@ These results describe checks actually performed during project creation, rather
 - Reusing an operation key with a changed payload is rejected.
 
 ## Limits
+
+### GitHub Pages follow-up
+
+The [Pages deployment](https://github.com/brianlukonsolo/langchain-langgraph-field-guide/actions/runs/50214252155) completed successfully on 18 December 2026, independently of the blocked course CI. The live site is **https://brianlukonsolo.github.io/langchain-langgraph-field-guide/**. The source changes passed all 14 regular browser tests plus the repository-prefix deployment checks at 1440px and 390px widths. Those deployment checks were also run successfully against the actual public HTTPS site. This is deployment and browser evidence, not a claim that the blocked hosted course test job ran.
 
 The initial [GitHub Actions run](https://github.com/brianlukonsolo/langchain-langgraph-field-guide/actions/runs/50212117991) did not start. GitHub's check annotation states: "The job was not started because your account is locked due to a billing issue." This is an account-level hosting restriction. The passing Windows, Docker/Linux, browser, and accessibility results above were run locally. After resolving the account restriction, rerun the workflow to obtain hosted CI evidence.
 
