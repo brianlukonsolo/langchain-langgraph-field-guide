@@ -2,11 +2,11 @@ import {test,expect} from '@playwright/test';
 import {lessons} from '../../src/course.js';
 import {sources} from '../../src/sources.js';
 
-test('bright default and theme choices persist across reloads', async ({page}) => {
+test('paper default and theme choices persist across reloads', async ({page}) => {
   await page.goto('/');
-  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+  await expect(page.locator('html')).toHaveAttribute('data-theme','paper');
   const picker=page.getByRole('combobox',{name:'Colour theme'});
-  await expect(picker).toHaveValue('light');
+  await expect(picker).toHaveValue('paper');
   for(const theme of ['paper','dark','light']) {
     await picker.selectOption(theme);
     await page.reload();
@@ -16,7 +16,7 @@ test('bright default and theme choices persist across reloads', async ({page}) =
   }
   await page.evaluate(()=>localStorage.setItem('bl-field-guide-theme','invalid'));
   await page.reload();
-  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+  await expect(page.locator('html')).toHaveAttribute('data-theme','paper');
 });
 
 test('overview loads without errors and fits the viewport',async({page})=>{

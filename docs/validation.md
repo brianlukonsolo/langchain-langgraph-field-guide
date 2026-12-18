@@ -41,7 +41,7 @@ These results describe checks actually performed during project creation, rather
 
 ### Themes and automatic-publishing follow-up
 
-The interface now defaults to Light, with saved Paper and Dark options. All 16 browser checks passed on the Vite development server and the rebuilt Docker/Nginx container. Native-source and bundled Pages previews passed desktop/mobile checks of all 24 lessons, asset/download paths, theme switching and persistence, and browser errors. Screenshots were refreshed for the bright default.
+The themes release added Light, Paper, and Dark, with saved preferences. All 16 browser checks passed on the Vite development server and the rebuilt Docker/Nginx container. Native-source and bundled Pages previews passed desktop/mobile checks of all 24 lessons, asset/download paths, theme switching and persistence, and browser errors. Paper is now the default; existing saved choices remain respected.
 
 Pages is configured to publish native browser modules directly from `main` at repository root, using `.nojekyll`. This allows GitHub's built-in Pages deployment to publish each main-branch push without relying on the blocked custom course CI. See [github-pages.md](github-pages.md) for the current publishing setup.
 

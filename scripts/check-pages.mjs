@@ -15,7 +15,7 @@ try {
     await page.goto(base);
     await page.getByRole('heading', { name: 'Build agents. Understand the system.' }).waitFor();
     await page.getByRole('combobox', { name: 'Colour theme' }).waitFor();
-    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'paper');
     const moduleSrc = await page.locator('script[type="module"]').getAttribute('src');
     const native = new URL(moduleSrc, base).pathname.endsWith('/src/main.js');
     const assetBase = native ? new URL('public/', base).href : base;

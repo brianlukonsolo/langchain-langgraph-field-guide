@@ -10,7 +10,7 @@ A comprehensive introduction to engineering enterprise AI agents with **LangChai
 
 The course combines roughly **9,700 words** of original teaching material with exercises, worked solutions, knowledge checks, and a runnable support-operations capstone. The frontend is a restrained, responsive learning environment with terminal-style examples, search, and locally saved progress.
 
-Choose **Light**, **Paper**, or **Dark** in the header. Light is the default, and your browser remembers your choice. The live site updates automatically after each push to `main`.
+Choose **Light**, **Paper**, or **Dark** in the header. Paper is the default, and your browser remembers your choice. The live site updates automatically after each push to `main`.
 
 **Source snapshot: 18 December 2026.** Framework explanations link to official documentation; security and operations material links to primary OWASP, MCP, Python, Docker, and Google SRE references. See the [source and version register](docs/sources.md). “Latest” is date-bounded: dependencies are pinned so your course stays reproducible.
 
